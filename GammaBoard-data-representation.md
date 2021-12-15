@@ -9,5 +9,5 @@
 
 
 ## Format
-- astropy tables --> use `['name']` 
+- astropy tables --> use `['name']` rather than `.name` (pandas)
 - use astropy units
