@@ -1,5 +1,13 @@
 1. Make a PR to bump version number in `ctaplot/__init__.py` and merge
 2. Prepare a release in GitHub
+
+
+***
+
+The GitHub release should publish also the PyPi package.
+
+If not, here is the legacy method:
+
 3. Prepare PyPi
    - `git checkout vx.y.z`
    - `python setup.py sdist`
@@ -9,7 +17,6 @@
    - `twine upload dist/mon_package-2.0.0.tar.gz -r pypi`
 
 
-***
 
 Note: configuration in file `~/.pypirc`:
 
